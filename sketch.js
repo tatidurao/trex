@@ -119,7 +119,8 @@ function draw(){
     // o trex pula quando a tecla espaço é acionada só
     //funciona o espaço quando a posição
     //y estiver maior ou igual a 100 não permitindo pular +.
-    if(keyDown("space") && trex.y >=160){
+    console.log(trex.y)
+    if(keyDown("space") && trex.y >=165){
       trex.velocityY = -10;
       somSalto.play();
     }
